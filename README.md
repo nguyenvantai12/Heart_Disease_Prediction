@@ -116,7 +116,7 @@ Heart_Disease_Prediction/
 │   ├── *.pkl                   # Bảy tệp mô hình và tiền xử lý
 │   ├── metrics.json            # Chỉ số, cách chia tập, phiên bản, mã băm
 │   └── model_comparison.csv    # Bảng so sánh 12 cấu hình
-├── docs/                       # Biểu đồ, hướng dẫn GitHub và nội dung CV
+├── docs/                       # Biểu đồ kết quả đánh giá
 ├── scripts/                    # Chạy notebook và tạo báo cáo
 ├── tests/test_project.py       # Kiểm thử tiền xử lý, mô hình và giao diện
 ├── requirements.txt
@@ -126,4 +126,3 @@ Heart_Disease_Prediction/
 
 GitHub Actions tự động kiểm tra việc tách biệt dữ liệu huấn luyện/kiểm tra, tính nhất quán của kết quả mô hình và thao tác dự đoán trên giao diện khi có lần đẩy mã hoặc yêu cầu hợp nhất.
 
-Xem [hướng dẫn đưa lên GitHub và nội dung CV tiếng Việt](docs/GITHUB_AND_CV.md).
