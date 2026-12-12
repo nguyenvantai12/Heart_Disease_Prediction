@@ -1,0 +1,262 @@
+{
+  "dataset_sha256": "948420b084d8a3a0ca42b8419fce9aee175879e43f8aedf712377899a67aa49b",
+  "python_version": "3.13.7",
+  "sklearn_version": "1.6.1",
+  "random_state": 42,
+  "train_rows": 734,
+  "test_rows": 184,
+  "split": "stratified 80/20; all fitted preprocessing uses training rows only",
+  "correlation_features": [
+    "Age",
+    "Sex",
+    "ChestPainType",
+    "RestingBP",
+    "Cholesterol",
+    "FastingBS",
+    "MaxHR",
+    "ExerciseAngina",
+    "Oldpeak",
+    "ST_Slope"
+  ],
+  "rfe_features": [
+    "Sex",
+    "ChestPainType",
+    "Cholesterol",
+    "FastingBS",
+    "ExerciseAngina",
+    "Oldpeak",
+    "ST_Slope"
+  ],
+  "pca_components": 6,
+  "pca_explained_variance": 0.8609511545570848,
+  "results": [
+    {
+      "model": "K-Nearest Neighbors (KNN)",
+      "method": "Correlation",
+      "accuracy": 0.8858695652173914,
+      "precision": 0.8857142857142857,
+      "recall": 0.9117647058823529,
+      "f1": 0.8985507246376812,
+      "roc_auc": 0.9202534672405549,
+      "confusion_matrix": [
+        [
+          70,
+          12
+        ],
+        [
+          9,
+          93
+        ]
+      ]
+    },
+    {
+      "model": "K-Nearest Neighbors (KNN)",
+      "method": "RFE",
+      "accuracy": 0.8967391304347826,
+      "precision": 0.8878504672897196,
+      "recall": 0.9313725490196079,
+      "f1": 0.9090909090909091,
+      "roc_auc": 0.9249163079866093,
+      "confusion_matrix": [
+        [
+          70,
+          12
+        ],
+        [
+          7,
+          95
+        ]
+      ]
+    },
+    {
+      "model": "K-Nearest Neighbors (KNN)",
+      "method": "PCA",
+      "accuracy": 0.8369565217391305,
+      "precision": 0.8673469387755102,
+      "recall": 0.8333333333333334,
+      "f1": 0.85,
+      "roc_auc": 0.8954447632711622,
+      "confusion_matrix": [
+        [
+          69,
+          13
+        ],
+        [
+          17,
+          85
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "method": "Correlation",
+      "accuracy": 0.7934782608695652,
+      "precision": 0.8137254901960784,
+      "recall": 0.8137254901960784,
+      "f1": 0.8137254901960784,
+      "roc_auc": 0.8408058345289335,
+      "confusion_matrix": [
+        [
+          63,
+          19
+        ],
+        [
+          19,
+          83
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "method": "RFE",
+      "accuracy": 0.8532608695652174,
+      "precision": 0.8504672897196262,
+      "recall": 0.8921568627450981,
+      "f1": 0.8708133971291866,
+      "roc_auc": 0.8806791009086562,
+      "confusion_matrix": [
+        [
+          66,
+          16
+        ],
+        [
+          11,
+          91
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "method": "PCA",
+      "accuracy": 0.7717391304347826,
+      "precision": 0.8333333333333334,
+      "recall": 0.7352941176470589,
+      "f1": 0.78125,
+      "roc_auc": 0.7859875657580104,
+      "confusion_matrix": [
+        [
+          67,
+          15
+        ],
+        [
+          27,
+          75
+        ]
+      ]
+    },
+    {
+      "model": "Naive Bayes",
+      "method": "Correlation",
+      "accuracy": 0.8858695652173914,
+      "precision": 0.8932038834951457,
+      "recall": 0.9019607843137255,
+      "f1": 0.8975609756097561,
+      "roc_auc": 0.9295791487326638,
+      "confusion_matrix": [
+        [
+          71,
+          11
+        ],
+        [
+          10,
+          92
+        ]
+      ]
+    },
+    {
+      "model": "Naive Bayes",
+      "method": "RFE",
+      "accuracy": 0.8858695652173914,
+      "precision": 0.8785046728971962,
+      "recall": 0.9215686274509803,
+      "f1": 0.8995215311004785,
+      "roc_auc": 0.921389287422286,
+      "confusion_matrix": [
+        [
+          69,
+          13
+        ],
+        [
+          8,
+          94
+        ]
+      ]
+    },
+    {
+      "model": "Naive Bayes",
+      "method": "PCA",
+      "accuracy": 0.8695652173913043,
+      "precision": 0.8823529411764706,
+      "recall": 0.8823529411764706,
+      "f1": 0.8823529411764706,
+      "roc_auc": 0.9010043041606887,
+      "confusion_matrix": [
+        [
+          70,
+          12
+        ],
+        [
+          12,
+          90
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "method": "Correlation",
+      "accuracy": 0.8804347826086957,
+      "precision": 0.8636363636363636,
+      "recall": 0.9313725490196079,
+      "f1": 0.8962264150943396,
+      "roc_auc": 0.8971783835485413,
+      "confusion_matrix": [
+        [
+          67,
+          15
+        ],
+        [
+          7,
+          95
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "method": "RFE",
+      "accuracy": 0.8695652173913043,
+      "precision": 0.8545454545454545,
+      "recall": 0.9215686274509803,
+      "f1": 0.8867924528301887,
+      "roc_auc": 0.8914992826398852,
+      "confusion_matrix": [
+        [
+          66,
+          16
+        ],
+        [
+          8,
+          94
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "method": "PCA",
+      "accuracy": 0.8478260869565217,
+      "precision": 0.8490566037735849,
+      "recall": 0.8823529411764706,
+      "f1": 0.8653846153846154,
+      "roc_auc": 0.8837876614060259,
+      "confusion_matrix": [
+        [
+          66,
+          16
+        ],
+        [
+          12,
+          90
+        ]
+      ]
+    }
+  ]
+}
